@@ -44,7 +44,7 @@ g++ -std=c++17 tests.cpp -o tests
 | `1 / 3 * 3` | 0.999999 | 1 |
 | `1 / 0` | `inf` | "division by zero" |
 
-I wrote the original code for coursework at Bishop's University. I made this revision with help from an AI assistant.
+I wrote the original code for coursework at Bishop's University.
 
 ## Known limitations
 
